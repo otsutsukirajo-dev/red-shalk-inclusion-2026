@@ -1,0 +1,7 @@
+# Documentation AOKA
+
+Documentation du projet pour le hackathon Red Shalk Inclusion 2026.
+
+Structure :
+- conception/: Décisions d'architecture, choix technologiques, maquettes
+- documentation/: Guide utilisateur, documentation API, spécifications

@@ -1,0 +1,7 @@
+# Services
+
+Services et API pour la communication avec le backend Laravel :
+- api/: Fonctions Axios pour les appels API
+- auth/: Gestion de l'authentification avec Laravel Sanctum
+- socket/: Événements en temps réel (optionnel)
+- utils/: Services utilitaires

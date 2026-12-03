@@ -1,0 +1,8 @@
+# Layouts React
+
+Composants de layout pour l'application :
+- Navbar/: Navigation bar moderne avec support bilingue (FR/MG)
+- Sidebar/: Sidebar pour le tableau de bord administrateur
+- Footer/: Footer de l'application
+- DashboardLayout/: Layout spécifique au tableau de bord
+- AuthLayout/: Layout pour pages d'authentification

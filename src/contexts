@@ -1,0 +1,7 @@
+# Contextes React
+
+Contextes globaux pour l'application :
+- AuthContext/: État d'authentification global
+- ThemeContext/: Thème clair/sombre
+- LocaleContext/: Gestion bilingue (Français/Malgache)
+- UserContext/: Données utilisateur connecté

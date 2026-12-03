@@ -1,0 +1,21 @@
+.hero-glow {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgb(224 242 254 / 75%), transparent 58%),
+    linear-gradient(180deg, #f8fafc 0%, #fff 100%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-glow {
+    animation: settle-in 700ms ease-out both;
+  }
+}
+
+@keyframes settle-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

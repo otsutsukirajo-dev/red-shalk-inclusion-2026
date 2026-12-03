@@ -1,0 +1,8 @@
+# Library - AOKA
+
+Utilitaires et fonctionshelpers pour l'application.
+
+- utils/: Fonctions utilitaires générales
+- constants/: Constantes de l'application
+- api/: Configuration des API endpoints
+- storage/: Stockage local (localStorage)

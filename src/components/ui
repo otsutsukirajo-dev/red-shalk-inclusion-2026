@@ -1,0 +1,19 @@
+# Composants UI - AOKA
+
+Bibliothèque de composants UI réutilisables construits avec Tailwind CSS et Radix UI.
+
+Structure :
+- button/: Boutons primaires, secondaires, danger
+- input/: Champs de formulaire avec label
+- card/: Cartes de contenu
+- badge/: Badges d'état
+- divider/: Separators
+- section/: Sections de page
+- alert/: Alertes et messages
+
+Tous les composants sont pleinement typés en TypeScript et suivent les directives de conception AOKA :
+- Palette de couleurs : manga (arrière-plan), terre (actions), bleu foncé (confiance), bleu clair (paix)
+- Coins légèrement arrondis sur tous les éléments
+- Espacement cohérent (scale 4)
+- Lisibilité optimale
+- États de chargement et d'erreur

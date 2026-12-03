@@ -1,0 +1,8 @@
+# Utilitaires
+
+Fonctions utilitaires et helpers pour l'application :
+- format/: Fonctions de formatage (dates, nombres, adresses)
+- validation/: Fonctions de validation de formulaires
+- storage/: Stockage local (localStorage) pour données hors connexion
+- translation/: Fonctions de traduction FR/MG
+- constants/: Constantes de l'application

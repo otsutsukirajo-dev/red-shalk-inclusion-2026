@@ -1,0 +1,9 @@
+# Hooks React
+
+Hooks personnalisés pour la logique métier :
+- useAuth/: Gestion de l'authentification et du token
+- useForm/: Gestion des formulaires avec validation
+- useToast/: Notifications toast
+- useConfirmSafety/: Hook pour le module Mifandray
+- useCyclonePrep/: Hook pour la préparation aux cyclones (Module Momana)
+- useDamageReport/: Hook pour le module Mifanampy
